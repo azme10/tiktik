@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TikTok Video Manager - Legal Documents
 
 This repository contains the Terms of Service and Privacy Policy for the TikTok Video Manager application.
@@ -34,3 +35,7 @@ After enabling GitHub Pages, these documents will be available at:
 ---
 
 *Last updated: August 8, 2025*
+=======
+# tiktik
+Legal documents for TikTok Video Manager app
+>>>>>>> e31c43ba4362a0ba0868e261c84867a2cbefaf30
